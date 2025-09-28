@@ -1,7 +1,10 @@
 const TaskInput = () => {
   return (
-    <div></div>
-  )
+    <form>
+      <input type="text" placeholder="Adicione uma nova tarefa" />
+      <button type="submit">Adicionar</button>
+    </form>
+  );
 }
 
-export default Input
+export default TaskInput

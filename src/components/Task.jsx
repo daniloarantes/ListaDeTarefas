@@ -1,6 +1,9 @@
 const Task = () => {
   return (
-    <div></div>
+  <li>
+    <span>Texto da Tarefa</span>
+    <button>Remover</button>
+  </li>
   )
 }
 

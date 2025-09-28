@@ -1,6 +1,13 @@
+import Task from './Task';
+
+
 const TaskList = () => {
   return (
-    <div></div>
+    <ul>
+      <Task />
+      <Task />
+      <Task />
+    </ul>
   )
 }
 
